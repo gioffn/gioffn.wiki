@@ -1,5 +1,6 @@
 # **DEFINIÇÃO DE DEMANDA DE DESENVOLVIMENTO**
 
+
 ## 1. O problema ou oportunidade percebida
 O grupo decidiu desenvolver um app delivery de comida para públicos com restrições alimentares, mais especificamente pessoas vegetarianas/veganas, visto que os apps delivery existentes no mercado visam a um público amplo, o que muitas vezes não acaba sendo uma boa opção para o nicho aqui citado.
 
