@@ -1,5 +1,7 @@
 # **DEFINIÇÃO DE DEMANDA DE DESENVOLVIMENTO**
 
+![](https://github.com/gioffn/gioffn/blob/5a5e2ec755bbc21c740f59655e260e5241730e1d/Green%20Professional%20Aesthetic%20Project%20Management%20Process%20Timeline%20Graph.png)
+
 
 ## 1. O problema ou oportunidade percebida
 O grupo decidiu desenvolver um app delivery de comida para públicos com restrições alimentares, mais especificamente pessoas vegetarianas/veganas, visto que os apps delivery existentes no mercado visam a um público amplo, o que muitas vezes não acaba sendo uma boa opção para o nicho aqui citado.
